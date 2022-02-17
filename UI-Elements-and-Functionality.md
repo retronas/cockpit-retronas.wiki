@@ -43,7 +43,7 @@ Determines a relationship between elements at runtime using `id`-suffix
 1. Appropriate value is read and passed to the executing function based on the event handler type of the `button` element
 
 ## Pagination
-`'click'` type event listeners for pagination are added based on the class `rn-menu-item` at page load. The click event will read in the id of triggering element, append `-page` to the id and providing the element exists toggle visibility through the classes `rn-show` and `rn-hidden`
+`click` type event listeners for pagination are added based on the class `rn-menu-item` at page load. The `click` event will trigger a read of the element `id`, append `-page` to the `id` and (providing the element exists) toggle visibility through the classes `rn-show` and `rn-hidden`
 
 
 ### Example
