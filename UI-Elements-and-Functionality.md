@@ -58,8 +58,8 @@ Determines a relationship between elements at runtime using `id`-suffix
 1. If the page exists, the page is displayed to the user, if not nothing happens, check console for errors.
 
 
-## Operation Prefix
-The operation
+## Operational Prefix
+The operation of some functions can be influenced by appending a prefix to the element `id`
 |  prefix | attribute | runner | description |
 | ------------ | ------------ | ------------ | ------------ |
 | `s-` | `id` |`script_runner.sh` | execute a `static` script in place of default `dynamic` type |
