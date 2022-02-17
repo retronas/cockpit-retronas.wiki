@@ -15,7 +15,7 @@ All operations are javascript based using `cockpit.js`
 | script  | privileged | description |
 | ------------ | ------------ | ------------ |
 | `ansible-runner.sh`  | yes  | execute ansible-playbook based on a keyword match in `/opt/retronas/ansible` |
-| `script-runner.sh`   | no* | execute (dynamic|static) script based on name |
+| `script-runner.sh`   | no* | execute dynamic or static scripts based on name |
 
 *privileges can be escalated with scripts based on system policy etc
 
@@ -23,10 +23,10 @@ All operations are javascript based using `cockpit.js`
 ## Event Handlers
 | class | element  | description  |
 | ------------ | ------------ | ------------ |
-| `rn-value-updater`  | `button` | Takes a value from an associated (by-id) input and passes said value as an execution param to |
-| `rn-installer`  | `button`  | Takes the element id and passes it to `ansible-runner.sh`  |
-| `rn-script`  | `button`  | Take the element id and passes it to `script-runner.sh`  |
-| `rn-menu-item`  | `li` | Takes the element id and displays the associated content  |
+| `rn-value-updater`  | `button` | Takes a `value` from an associated (by-id) input and passes said `value` as an execution param to `script_runner.sh` |
+| `rn-installer`  | `button`  | Takes the element `id` and passes it to `ansible-runner.sh`  |
+| `rn-script`  | `button`  | Take the element `id` and passes it to `script-runner.sh`  |
+| `rn-menu-item`  | `li` | Takes the element `id` and displays the associated content  |
 
 
 ## Association
